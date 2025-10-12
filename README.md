@@ -22,6 +22,10 @@ Fine-tunes `meta-llama/Meta-Llama-3.1-8B` with QLoRA to predict appliance prices
 - Download or use the public adapter from the Hugging Face Hub: [`SameehK/Amazon-appliances-price-prediction-finetuned-model-2025-10-11_12.32.04`](https://huggingface.co/SameehK/Amazon-appliances-price-prediction-finetuned-model-2025-10-11_12.32.04).
 - After pulling from the Hub, load with `AutoModelForCausalLM.from_pretrained("SameehK/Amazon-appliances-price-prediction-finetuned-model-2025-10-11_12.32.04", device_map="auto")` and prompt with your own catalog descriptions.
 
+- <img width="939" height="1074" alt="Screenshot 2025-10-12 180059" src="https://github.com/user-attachments/assets/a9fd86d2-6a68-4b64-8edb-d92376246fdd" />
+
+
+
 ## Repository Contents
 - `1_data_curation.ipynb`: dataset curation pipeline that filters Amazon listings to appliances and shapes the training text.
 - `2_finetuning.ipynb`: main QLoRA fine-tuning run that uploads checkpoints to the Hub.
